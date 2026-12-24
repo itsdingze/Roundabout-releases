@@ -1,0 +1,10 @@
+name: Suggest an idea
+description: Something you want Roundabout to do.
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What do you want to do?
+      description: Say how you do it today, too.
+    validations:
+      required: true

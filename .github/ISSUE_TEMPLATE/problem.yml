@@ -1,0 +1,26 @@
+name: Report a problem
+description: Something isn't working right.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Say what you did and what you expected. Add a screenshot if you can.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Roundabout version
+      description: In Settings, under General.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      description: In the Apple menu, under About This Mac.
+      placeholder: "26.0"
+    validations:
+      required: true
